@@ -53,6 +53,7 @@ claude/
 .claude/scheduled_tasks.lock
 
 # Impeccable design tooling — local only, not for public repo
+.claude/skills/impeccable/
 .impeccable/
 DESIGN.md
 PRODUCT.md
